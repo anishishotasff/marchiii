@@ -1,0 +1,12 @@
+{
+  "name": "maricha-web-flasher",
+  "version": "1.2.0",
+  "description": "MARICHA ESP32 BLE Web Flasher - Browser-based ESP32 firmware installer",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "deploy": "vercel --prod"
+  },
+  "keywords": ["esp32", "ble", "web-flasher", "esptool", "maricha"],
+  "author": "TechChip",
+  "license": "MIT"
+}
